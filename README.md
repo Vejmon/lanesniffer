@@ -9,3 +9,4 @@ to be buildt!
 usefull links:
 
 - https://pico2.pinout.xyz/
+- https://fibel.no/product/sgpt5053c-npn-fototransistor/

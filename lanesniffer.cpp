@@ -20,7 +20,7 @@ static void gpio_callback(uint gpio, uint32_t events)
 {
     if (events & GPIO_IRQ_EDGE_FALL) {
         critical_section_enter_blocking(&print_cs);
-        printf("GP%u:%llu\n", gpio, (unsigned long long)time_us_64());
+        printf("%u:%llu\n", gpio, (unsigned long long)time_us_64());
         critical_section_exit(&print_cs);
     }
 }
